@@ -185,7 +185,6 @@ The app will open automatically at:
 ├── app.py
 ├── bms.sql
 ├── README.md
-└── screenshots/         # optional screenshot folder
 ```
 
 ---
